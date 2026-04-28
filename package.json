@@ -1,0 +1,13 @@
+{
+  "name": "vivaha-wedding-planner",
+  "version": "1.0.0",
+  "description": "India's Premium Wedding Marketplace",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

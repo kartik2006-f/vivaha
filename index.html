@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vivāha — India's Premium Wedding Marketplace</title>
+    <meta name="description" content="Find trusted wedding vendors near you. Browse photographers, decorators, caterers, makeup artists and more. Plan your dream Indian wedding with Vivāha.">
+    <meta name="keywords" content="wedding planner India, wedding vendors, wedding marketplace, Indian wedding, photographer, decorator, caterer, makeup artist">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-mandala"></div>
+            <span class="preloader-text">विवाह</span>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="main-nav" class="navbar">
+        <div class="container navbar-inner">
+            <a href="#/" class="logo" id="nav-logo">
+                <span class="logo-icon">✦</span>
+                <span class="logo-text">Vivāha</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#/" class="nav-link" data-page="home">Home</a>
+                <a href="#/categories" class="nav-link" data-page="categories">Categories</a>
+                <a href="#/vendors" class="nav-link" data-page="vendors">Vendors</a>
+                <a href="#/about" class="nav-link" data-page="about">About</a>
+                <a href="#/contact" class="nav-link" data-page="contact">Contact</a>
+                <a href="#/pricing" class="nav-link" data-page="pricing">Pricing</a>
+            </div>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="#/customer/dashboard" class="btn btn-outline btn-sm" id="nav-dashboard-btn">
+                    <i class="fas fa-user"></i> Dashboard
+                </a>
+                <a href="#/login" class="btn btn-primary btn-sm" id="nav-login-btn">
+                    <i class="fas fa-sign-in-alt"></i> Login
+                </a>
+                <button class="hamburger" id="hamburger" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#/" class="mobile-link" data-page="home">Home</a>
+            <a href="#/categories" class="mobile-link" data-page="categories">Categories</a>
+            <a href="#/vendors" class="mobile-link" data-page="vendors">Vendors</a>
+            <a href="#/about" class="mobile-link" data-page="about">About</a>
+            <a href="#/contact" class="mobile-link" data-page="contact">Contact</a>
+            <a href="#/pricing" class="mobile-link" data-page="pricing">Pricing</a>
+            <div class="mobile-menu-actions">
+                <a href="#/login" class="btn btn-primary btn-block">Login / Sign Up</a>
+                <a href="#/vendor/register" class="btn btn-gold btn-block">Join as Vendor</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main id="app-content"></main>
+
+    <!-- Footer -->
+    <footer id="main-footer" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#/" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Vivāha</span>
+                    </a>
+                    <p class="footer-desc">India's most trusted wedding marketplace. Connecting couples with verified wedding professionals since 2024.</p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links-col">
+                    <h4>For Couples</h4>
+                    <a href="#/vendors">Find Vendors</a>
+                    <a href="#/categories">Browse Categories</a>
+                    <a href="#/customer/dashboard">Wedding Checklist</a>
+                    <a href="#/customer/dashboard">Budget Planner</a>
+                    <a href="#/login">Create Account</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>For Vendors</h4>
+                    <a href="#/vendor/register">List Your Business</a>
+                    <a href="#/pricing">View Plans</a>
+                    <a href="#/vendor/dashboard">Vendor Dashboard</a>
+                    <a href="#/vendor/login">Vendor Login</a>
+                    <a href="#/about">Success Stories</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Popular Cities</h4>
+                    <a href="#/vendors?city=Delhi">Delhi</a>
+                    <a href="#/vendors?city=Mumbai">Mumbai</a>
+                    <a href="#/vendors?city=Jaipur">Jaipur</a>
+                    <a href="#/vendors?city=Lucknow">Lucknow</a>
+                    <a href="#/vendors?city=Bangalore">Bangalore</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Support</h4>
+                    <a href="#/contact">Contact Us</a>
+                    <a href="#/about">About Us</a>
+                    <a href="#/faq">FAQs</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vivāha. All rights reserved. Made with <i class="fas fa-heart" style="color:var(--rose)"></i> in India</p>
+                <div class="footer-badges">
+                    <span class="badge-trust"><i class="fas fa-shield-halved"></i> Verified Vendors</span>
+                    <span class="badge-trust"><i class="fas fa-lock"></i> Secure Platform</span>
+                    <span class="badge-trust"><i class="fas fa-headset"></i> 24/7 Support</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget" id="chat-widget">
+        <button class="chat-toggle" id="chat-toggle" aria-label="Chat">
+            <i class="fas fa-comments"></i>
+            <span class="chat-badge">1</span>
+        </button>
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="chat-avatar">V</div>
+                    <div>
+                        <div class="chat-name">Vivāha Support</div>
+                        <div class="chat-status">Online</div>
+                    </div>
+                </div>
+                <button class="chat-close" id="chat-close"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-messages" id="chat-messages">
+                <div class="chat-msg chat-msg-received">
+                    <p>Namaste! 🙏 Welcome to Vivāha. How can we help you plan your dream wedding?</p>
+                    <span class="chat-time">Just now</span>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" placeholder="Type your message..." id="chat-input" class="chat-input">
+                <button class="chat-send" id="chat-send"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/components.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/categories.js"></script>
+    <script src="js/pages/vendors.js"></script>
+    <script src="js/pages/vendor-profile.js"></script>
+    <script src="js/pages/auth.js"></script>
+    <script src="js/pages/customer-dashboard.js"></script>
+    <script src="js/pages/vendor-dashboard.js"></script>
+    <script src="js/pages/admin-dashboard.js"></script>
+    <script src="js/pages/about.js"></script>
+    <script src="js/pages/contact.js"></script>
+    <script src="js/pages/pricing.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
